@@ -1,0 +1,18 @@
+{
+  "source": "https://www.xxenglish.com/root/archives",
+  "generatedAt": "2026-06-14T03:54:49.878688+00:00",
+  "entries": 1751,
+  "examples": 15660,
+  "byType": {
+    "root": 1417,
+    "prefix": 140,
+    "suffix": 194,
+    "unknown": 0
+  },
+  "byLevel": {
+    "junior": 182,
+    "middle": 191,
+    "senior": 165,
+    "other": 156
+  }
+}
